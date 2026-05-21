@@ -1,0 +1,4 @@
+connection_id_export: azure-sas
+database: database
+schema: dbo
+table: TM_DIM

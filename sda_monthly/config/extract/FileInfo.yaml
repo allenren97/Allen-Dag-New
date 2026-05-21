@@ -1,0 +1,6 @@
+engine: mssql
+connection_id_import: sda_sql
+database: TLCDW
+schema: dbo
+table: FileInfo
+predicate: null
